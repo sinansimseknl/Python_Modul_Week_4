@@ -1,0 +1,13 @@
+{
+  "books": [
+    {
+      "type": "Novel",
+      "book_id": "robinson",
+      "title": "ss",
+      "author": "ssinan$",
+      "borrowed_by": null,
+      "genre": "1"
+    }
+  ],
+  "users": []
+}
